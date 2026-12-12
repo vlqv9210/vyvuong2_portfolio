@@ -86,14 +86,6 @@ python3 -m http.server 8000
 
 Visit `http://localhost:8000`.
 
-## Deployment
-
-The website is designed for GitHub Pages.
-
-In the repository settings, open **Pages**, select **Deploy from a branch**, choose the branch containing `index.html` (usually `main`) and `/(root)`, and save.
-
-Future commits pushed to the publishing branch trigger redeployment.
-
 ## Contact
 
 I welcome opportunities in data analytics, business intelligence, and related analytical roles.
