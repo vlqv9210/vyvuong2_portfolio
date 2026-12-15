@@ -15,6 +15,7 @@ I am interested in applying analytical and technical skills to business problems
 
 | Project | Focus | Technologies |
 | --- | --- | --- |
+| [Equity Performance & Market Risk Analytics](https://github.com/vlqv9210/equity-market-risk-analytics) | Financial performance, CAPM, market sensitivity, robust econometric modeling and risk analytics | Python, SQL, R, SQLite, Tableau |
 | [London Bike Analysis](https://github.com/vlqv9210/londonbike) | Bike-sharing trends and demand analysis | Python, Tableau, Jupyter |
 | [Titanic Survival Analysis & Prediction](https://github.com/vlqv9210/titanic-survival-prediction) | Exploratory analysis and predictive modeling | Python, Excel, scikit-learn |
 | Large-Scale Ratings Analytics | Distributed processing of 5 million lines of data | PySpark, AWS S3, EMR |
