@@ -1,9 +1,8 @@
-
 # Vy Vuong | Data Analytics Portfolio
 
-Personal portfolio showcasing my work in data analytics, business intelligence, statistical modeling, AI evaluation, and data automation.
+Personal portfolio showcasing my work in data analytics, business intelligence, statistical modeling, predictive analytics, AI evaluation, and data automation.
 
-**[View Portfolio](https://vlqv9210.github.io/vyvuong2_portfolio/)** · **[LinkedIn](https://www.linkedin.com/in/vy-vuong-b29a17287/)** · **[GitHub](https://github.com/vlqv9210?tab=repositories)**
+**[View Portfolio](https://vlqv9210.github.io/vyvuong2_portfolio/)** · **[LinkedIn](https://www.linkedin.com/in/vy-vuong-b29a17287/)** · **[GitHub](https://github.com/vlqv9210?tab=repositories)** · **[Tableau Public](https://public.tableau.com/app/profile/vy.vuong/vizzes)**
 
 ## About Me
 
@@ -15,6 +14,7 @@ I am interested in applying analytical and technical skills to business problems
 
 | Project | Focus | Technologies |
 | --- | --- | --- |
+| [Retail Revenue & Customer Growth Intelligence](https://github.com/vlqv9210/retail-customer-intelligence) · [Interactive dashboards](https://public.tableau.com/app/profile/vy.vuong/viz/RetailRevenueCustomerGrowthIntelligence/ExecutiveRetailPerformance) | End-to-end retail analytics covering 1.07 million source transaction records and £18.98M in historical net merchandise sales; data warehousing, revenue growth drivers, customer segmentation, cohort retention, market basket analysis, and predictive modeling | Python, PostgreSQL, SQL, Tableau, Excel, econometrics, scikit-learn |
 | [Equity Performance & Market Risk Analytics](https://github.com/vlqv9210/equity-market-risk-analytics) | Financial performance, CAPM, market sensitivity, robust econometric modeling and risk analytics | Python, SQL, R, SQLite, Tableau |
 | [London Bike Analysis](https://github.com/vlqv9210/londonbike) | Bike-sharing trends and demand analysis | Python, Tableau, Jupyter |
 | [Titanic Survival Analysis & Prediction](https://github.com/vlqv9210/titanic-survival-prediction) | Exploratory analysis and predictive modeling | Python, Excel, scikit-learn |
@@ -30,9 +30,9 @@ Additional projects include BKAnti Fat, Story Bites, and the Alfie Scholars webs
 
 - **Programming and analytics:** Python, SQL, R, Pandas, NumPy, PySpark, scikit-learn
 - **Visualization and reporting:** Tableau, Power BI, Excel, Matplotlib, Seaborn, Plotly, Airtable
-- **Databases:** MySQL, SQLite, Google BigQuery
+- **Databases:** PostgreSQL, MySQL, SQLite, Google BigQuery
 - **Cloud and automation:** AWS Lambda, S3, EMR, Azure, GCP, Docker, Git, APIs
-- **Core competencies:** Data cleaning, ETL, data modeling, statistical analysis, dashboard design, AI evaluation, process automation
+- **Core competencies:** Data cleaning, ETL, data quality testing, dimensional data modeling, statistical analysis, econometrics, predictive modeling, customer analytics, dashboard design, AI evaluation, process automation
 
 ## Professional Certifications
 
@@ -43,9 +43,9 @@ Additional projects include BKAnti Fat, Story Bites, and the Alfie Scholars webs
 
 - Responsive Navy & Emerald design with Plus Jakarta Sans typography
 - Professional experience, education, credentials, and leadership sections
-- Horizontal featured-project gallery with navigation controls
+- Horizontal gallery of nine featured projects with navigation controls
 - Additional projects displayed in a separate section
-- Downloadable résumé and direct links to project repositories and credentials
+- Downloadable résumé and direct links to project repositories, interactive dashboards, and credentials
 
 ## Website Technology
 
@@ -65,6 +65,7 @@ vyvuong2_portfolio/
     │   ├── styles.css
     │   └── swiper-bundle.min.css
     ├── img/
+    │   └── retail.png (retail dashboard preview; other images omitted)
     ├── js/
     └── pdf/
         └── DATA.pdf
@@ -93,13 +94,16 @@ I welcome opportunities in data analytics, business intelligence, and related an
 
 - [LinkedIn](https://www.linkedin.com/in/vy-vuong-b29a17287/)
 - [GitHub](https://github.com/vlqv9210?tab=repositories)
+- [Tableau Public](https://public.tableau.com/app/profile/vy.vuong/vizzes)
 - Seattle, Washington, USA
 
 ## Content and Attribution
 
 Portfolio content and original work are presented for professional purposes. Collaborative projects and third-party resources retain their respective ownership and attribution.
 
-No permission to reuse personal photographs or other protected materials is granted by this README.
+The retail dashboard preview presents data derived from Chen, D. (2012), *Online Retail II* [Dataset], UCI Machine Learning Repository ([DOI: 10.24432/C5CG6D](https://doi.org/10.24432/C5CG6D)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Data were cleaned, reconciled, classified, aggregated, and visualized by Vy Vuong. See the [retail project's dataset attribution and license](https://github.com/vlqv9210/retail-customer-intelligence/blob/main/DATA_LICENSE.md) for details.
+
+No permission to reuse personal photographs or other protected materials is granted by this README. This statement does not restrict rights granted by third-party licenses.
 
 ---
 
